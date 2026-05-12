@@ -1,6 +1,4 @@
-# Ignore entire data and outputs folders
-data
-outputs
+
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints
